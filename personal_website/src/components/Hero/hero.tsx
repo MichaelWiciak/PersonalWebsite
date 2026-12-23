@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import bg from "../../assets/MW.JPG";
+import bg from "../../assets/MW.jpeg";
 import { introTitles, introBio, introName } from "../../data/intro";
 import SocialIcons from "../SocialIcons/SocialIcons";
 
